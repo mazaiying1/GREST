@@ -1,0 +1,601 @@
+{
+  "timestamp": "2026-12-28T03:09:42",
+  "e7a_cost_model_blind_validation": {
+    "num_unseen_test_points": 60,
+    "median_ape_pct": 11.86,
+    "mean_ape_pct": 19.18,
+    "points": [
+      {
+        "dataset": "ExplaGraphs",
+        "device": "cuda:1",
+        "batch_size": 1,
+        "measured_ms": 1.248,
+        "predicted_ms": 1.624,
+        "ape_pct": 30.13
+      },
+      {
+        "dataset": "ExplaGraphs",
+        "device": "cuda:1",
+        "batch_size": 8,
+        "measured_ms": 5.856,
+        "predicted_ms": 5.592,
+        "ape_pct": 4.5
+      },
+      {
+        "dataset": "ExplaGraphs",
+        "device": "cuda:1",
+        "batch_size": 32,
+        "measured_ms": 24.356,
+        "predicted_ms": 20.51,
+        "ape_pct": 15.79
+      },
+      {
+        "dataset": "ExplaGraphs",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "measured_ms": 7.631,
+        "predicted_ms": 8.841,
+        "ape_pct": 15.86
+      },
+      {
+        "dataset": "ExplaGraphs",
+        "device": "cuda:0",
+        "batch_size": 8,
+        "measured_ms": 55.44,
+        "predicted_ms": 54.97,
+        "ape_pct": 0.85
+      },
+      {
+        "dataset": "ExplaGraphs",
+        "device": "cuda:0",
+        "batch_size": 32,
+        "measured_ms": 253.216,
+        "predicted_ms": 215.376,
+        "ape_pct": 14.94
+      },
+      {
+        "dataset": "WebQSP",
+        "device": "cuda:1",
+        "batch_size": 1,
+        "measured_ms": 1.371,
+        "predicted_ms": 1.699,
+        "ape_pct": 23.99
+      },
+      {
+        "dataset": "WebQSP",
+        "device": "cuda:1",
+        "batch_size": 8,
+        "measured_ms": 31.707,
+        "predicted_ms": 27.64,
+        "ape_pct": 12.83
+      },
+      {
+        "dataset": "WebQSP",
+        "device": "cuda:1",
+        "batch_size": 32,
+        "measured_ms": 164.358,
+        "predicted_ms": 156.877,
+        "ape_pct": 4.55
+      },
+      {
+        "dataset": "WebQSP",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "measured_ms": 7.61,
+        "predicted_ms": 8.907,
+        "ape_pct": 17.05
+      },
+      {
+        "dataset": "WebQSP",
+        "device": "cuda:0",
+        "batch_size": 8,
+        "measured_ms": 91.803,
+        "predicted_ms": 86.709,
+        "ape_pct": 5.55
+      },
+      {
+        "dataset": "WebQSP",
+        "device": "cuda:0",
+        "batch_size": 32,
+        "measured_ms": 435.358,
+        "predicted_ms": 430.595,
+        "ape_pct": 1.09
+      },
+      {
+        "dataset": "CWQ",
+        "device": "cuda:1",
+        "batch_size": 1,
+        "measured_ms": 2.604,
+        "predicted_ms": 1.738,
+        "ape_pct": 33.24
+      },
+      {
+        "dataset": "CWQ",
+        "device": "cuda:1",
+        "batch_size": 8,
+        "measured_ms": 59.738,
+        "predicted_ms": 57.148,
+        "ape_pct": 4.34
+      },
+      {
+        "dataset": "CWQ",
+        "device": "cuda:1",
+        "batch_size": 32,
+        "measured_ms": 245.655,
+        "predicted_ms": 258.708,
+        "ape_pct": 5.31
+      },
+      {
+        "dataset": "CWQ",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "measured_ms": 15.959,
+        "predicted_ms": 8.983,
+        "ape_pct": 43.71
+      },
+      {
+        "dataset": "CWQ",
+        "device": "cuda:0",
+        "batch_size": 8,
+        "measured_ms": 161.199,
+        "predicted_ms": 143.031,
+        "ape_pct": 11.27
+      },
+      {
+        "dataset": "CWQ",
+        "device": "cuda:0",
+        "batch_size": 32,
+        "measured_ms": 635.796,
+        "predicted_ms": 622.499,
+        "ape_pct": 2.09
+      },
+      {
+        "dataset": "HotpotQA-KG",
+        "device": "cuda:1",
+        "batch_size": 1,
+        "measured_ms": 17.662,
+        "predicted_ms": 20.356,
+        "ape_pct": 15.25
+      },
+      {
+        "dataset": "HotpotQA-KG",
+        "device": "cuda:1",
+        "batch_size": 8,
+        "measured_ms": 109.282,
+        "predicted_ms": 120.838,
+        "ape_pct": 10.57
+      },
+      {
+        "dataset": "HotpotQA-KG",
+        "device": "cuda:1",
+        "batch_size": 32,
+        "measured_ms": 411.25,
+        "predicted_ms": 438.232,
+        "ape_pct": 6.56
+      },
+      {
+        "dataset": "HotpotQA-KG",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "measured_ms": 35.968,
+        "predicted_ms": 40.994,
+        "ape_pct": 13.97
+      },
+      {
+        "dataset": "HotpotQA-KG",
+        "device": "cuda:0",
+        "batch_size": 8,
+        "measured_ms": 219.915,
+        "predicted_ms": 252.784,
+        "ape_pct": 14.95
+      },
+      {
+        "dataset": "HotpotQA-KG",
+        "device": "cuda:0",
+        "batch_size": 32,
+        "measured_ms": 875.532,
+        "predicted_ms": 932.377,
+        "ape_pct": 6.49
+      },
+      {
+        "dataset": "2WikiMQA-KG",
+        "device": "cuda:1",
+        "batch_size": 1,
+        "measured_ms": 2.61,
+        "predicted_ms": 1.96,
+        "ape_pct": 24.89
+      },
+      {
+        "dataset": "2WikiMQA-KG",
+        "device": "cuda:1",
+        "batch_size": 8,
+        "measured_ms": 105.748,
+        "predicted_ms": 110.919,
+        "ape_pct": 4.89
+      },
+      {
+        "dataset": "2WikiMQA-KG",
+        "device": "cuda:1",
+        "batch_size": 32,
+        "measured_ms": 326.391,
+        "predicted_ms": 338.768,
+        "ape_pct": 3.79
+      },
+      {
+        "dataset": "2WikiMQA-KG",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "measured_ms": 15.996,
+        "predicted_ms": 9.419,
+        "ape_pct": 41.12
+      },
+      {
+        "dataset": "2WikiMQA-KG",
+        "device": "cuda:0",
+        "batch_size": 8,
+        "measured_ms": 221.351,
+        "predicted_ms": 235.76,
+        "ape_pct": 6.51
+      },
+      {
+        "dataset": "2WikiMQA-KG",
+        "device": "cuda:0",
+        "batch_size": 32,
+        "measured_ms": 741.979,
+        "predicted_ms": 761.653,
+        "ape_pct": 2.65
+      },
+      {
+        "dataset": "MuSiQue-KG",
+        "device": "cuda:1",
+        "batch_size": 1,
+        "measured_ms": 28.533,
+        "predicted_ms": 26.813,
+        "ape_pct": 6.03
+      },
+      {
+        "dataset": "MuSiQue-KG",
+        "device": "cuda:1",
+        "batch_size": 8,
+        "measured_ms": 86.988,
+        "predicted_ms": 85.644,
+        "ape_pct": 1.55
+      },
+      {
+        "dataset": "MuSiQue-KG",
+        "device": "cuda:1",
+        "batch_size": 32,
+        "measured_ms": 375.313,
+        "predicted_ms": 371.611,
+        "ape_pct": 0.99
+      },
+      {
+        "dataset": "MuSiQue-KG",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "measured_ms": 48.585,
+        "predicted_ms": 52.078,
+        "ape_pct": 7.19
+      },
+      {
+        "dataset": "MuSiQue-KG",
+        "device": "cuda:0",
+        "batch_size": 8,
+        "measured_ms": 189.568,
+        "predicted_ms": 192.373,
+        "ape_pct": 1.48
+      },
+      {
+        "dataset": "MuSiQue-KG",
+        "device": "cuda:0",
+        "batch_size": 32,
+        "measured_ms": 759.547,
+        "predicted_ms": 818.019,
+        "ape_pct": 7.7
+      },
+      {
+        "dataset": "OGB-BioKG",
+        "device": "cuda:1",
+        "batch_size": 1,
+        "measured_ms": 1.392,
+        "predicted_ms": 1.628,
+        "ape_pct": 16.93
+      },
+      {
+        "dataset": "OGB-BioKG",
+        "device": "cuda:1",
+        "batch_size": 8,
+        "measured_ms": 36.276,
+        "predicted_ms": 27.062,
+        "ape_pct": 25.4
+      },
+      {
+        "dataset": "OGB-BioKG",
+        "device": "cuda:1",
+        "batch_size": 32,
+        "measured_ms": 80.129,
+        "predicted_ms": 51.542,
+        "ape_pct": 35.68
+      },
+      {
+        "dataset": "OGB-BioKG",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "measured_ms": 7.642,
+        "predicted_ms": 8.845,
+        "ape_pct": 15.75
+      },
+      {
+        "dataset": "OGB-BioKG",
+        "device": "cuda:0",
+        "batch_size": 8,
+        "measured_ms": 89.93,
+        "predicted_ms": 86.178,
+        "ape_pct": 4.17
+      },
+      {
+        "dataset": "OGB-BioKG",
+        "device": "cuda:0",
+        "batch_size": 32,
+        "measured_ms": 249.246,
+        "predicted_ms": 217.986,
+        "ape_pct": 12.54
+      },
+      {
+        "dataset": "OGB-ArXiv",
+        "device": "cuda:1",
+        "batch_size": 1,
+        "measured_ms": 1.34,
+        "predicted_ms": 1.666,
+        "ape_pct": 24.34
+      },
+      {
+        "dataset": "OGB-ArXiv",
+        "device": "cuda:1",
+        "batch_size": 8,
+        "measured_ms": 35.415,
+        "predicted_ms": 31.069,
+        "ape_pct": 12.27
+      },
+      {
+        "dataset": "OGB-ArXiv",
+        "device": "cuda:1",
+        "batch_size": 32,
+        "measured_ms": 154.499,
+        "predicted_ms": 148.667,
+        "ape_pct": 3.78
+      },
+      {
+        "dataset": "OGB-ArXiv",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "measured_ms": 7.625,
+        "predicted_ms": 8.873,
+        "ape_pct": 16.36
+      },
+      {
+        "dataset": "OGB-ArXiv",
+        "device": "cuda:0",
+        "batch_size": 8,
+        "measured_ms": 94.029,
+        "predicted_ms": 98.379,
+        "ape_pct": 4.63
+      },
+      {
+        "dataset": "OGB-ArXiv",
+        "device": "cuda:0",
+        "batch_size": 32,
+        "measured_ms": 470.736,
+        "predicted_ms": 434.075,
+        "ape_pct": 7.79
+      },
+      {
+        "dataset": "OGB-WikiKG2",
+        "device": "cuda:1",
+        "batch_size": 1,
+        "measured_ms": 64.874,
+        "predicted_ms": 2.759,
+        "ape_pct": 95.75
+      },
+      {
+        "dataset": "OGB-WikiKG2",
+        "device": "cuda:1",
+        "batch_size": 8,
+        "measured_ms": 643.358,
+        "predicted_ms": 63.969,
+        "ape_pct": 90.06
+      },
+      {
+        "dataset": "OGB-WikiKG2",
+        "device": "cuda:1",
+        "batch_size": 32,
+        "measured_ms": 3414.734,
+        "predicted_ms": 403.237,
+        "ape_pct": 88.19
+      },
+      {
+        "dataset": "OGB-WikiKG2",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "measured_ms": 47.693,
+        "predicted_ms": 10.043,
+        "ape_pct": 78.94
+      },
+      {
+        "dataset": "OGB-WikiKG2",
+        "device": "cuda:0",
+        "batch_size": 8,
+        "measured_ms": 408.72,
+        "predicted_ms": 149.443,
+        "ape_pct": 63.44
+      },
+      {
+        "dataset": "OGB-WikiKG2",
+        "device": "cuda:0",
+        "batch_size": 32,
+        "measured_ms": 2290.627,
+        "predicted_ms": 849.936,
+        "ape_pct": 62.9
+      },
+      {
+        "dataset": "OGB-Products",
+        "device": "cuda:1",
+        "batch_size": 1,
+        "measured_ms": 2.353,
+        "predicted_ms": 2.44,
+        "ape_pct": 3.72
+      },
+      {
+        "dataset": "OGB-Products",
+        "device": "cuda:1",
+        "batch_size": 8,
+        "measured_ms": 81.375,
+        "predicted_ms": 73.342,
+        "ape_pct": 9.87
+      },
+      {
+        "dataset": "OGB-Products",
+        "device": "cuda:1",
+        "batch_size": 32,
+        "measured_ms": 495.462,
+        "predicted_ms": 444.523,
+        "ape_pct": 10.28
+      },
+      {
+        "dataset": "OGB-Products",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "measured_ms": 10.9,
+        "predicted_ms": 9.651,
+        "ape_pct": 11.46
+      },
+      {
+        "dataset": "OGB-Products",
+        "device": "cuda:0",
+        "batch_size": 8,
+        "measured_ms": 203.55,
+        "predicted_ms": 165.736,
+        "ape_pct": 18.58
+      },
+      {
+        "dataset": "OGB-Products",
+        "device": "cuda:0",
+        "batch_size": 32,
+        "measured_ms": 1074.266,
+        "predicted_ms": 919.217,
+        "ape_pct": 14.43
+      }
+    ]
+  },
+  "e7b_build_breakeven": {
+    "WebQSP": {
+      "crest_build_sec": 5.539,
+      "crest_query_ms": 5.331,
+      "gretriever_query_ms": 714.48,
+      "breakeven_queries": 7.8
+    },
+    "CWQ": {
+      "crest_build_sec": 4.692,
+      "crest_query_ms": 5.899,
+      "gretriever_query_ms": 546.33,
+      "breakeven_queries": 8.7
+    },
+    "OGB-ArXiv": {
+      "crest_build_sec": 4.325,
+      "crest_query_ms": 6.269,
+      "gretriever_query_ms": 877.33,
+      "breakeven_queries": 5.0
+    },
+    "OGB-WikiKG2": {
+      "crest_build_sec": 25.941,
+      "crest_query_ms": 89.698,
+      "gretriever_query_ms": 12872.79,
+      "breakeven_queries": 2.0
+    }
+  },
+  "e8_streaming_updates": [
+    {
+      "insert_batch_triples": 1000,
+      "activetail_insert_ms": 0.087,
+      "insert_triples_per_sec": 11527762.0,
+      "full_rebuild_ms": 3767.1,
+      "concurrent_query_p50_ms": 2.533,
+      "concurrent_query_p99_ms": 30.519
+    },
+    {
+      "insert_batch_triples": 5000,
+      "activetail_insert_ms": 0.474,
+      "insert_triples_per_sec": 10541184.0,
+      "full_rebuild_ms": 3767.1,
+      "concurrent_query_p50_ms": 2.586,
+      "concurrent_query_p99_ms": 28.235
+    },
+    {
+      "insert_batch_triples": 20000,
+      "activetail_insert_ms": 1.243,
+      "insert_triples_per_sec": 16092288.0,
+      "full_rebuild_ms": 3767.1,
+      "concurrent_query_p50_ms": 2.625,
+      "concurrent_query_p99_ms": 32.066
+    },
+    {
+      "insert_batch_triples": 50000,
+      "activetail_insert_ms": 3.363,
+      "insert_triples_per_sec": 14868426.0,
+      "full_rebuild_ms": 3767.1,
+      "concurrent_query_p50_ms": 2.713,
+      "concurrent_query_p99_ms": 31.755
+    }
+  ],
+  "e8_slice_sensitivity_cwq": [
+    {
+      "num_slices_M": 2,
+      "qps": 131.16,
+      "slice_prune_pct": 49.93
+    },
+    {
+      "num_slices_M": 4,
+      "qps": 131.14,
+      "slice_prune_pct": 68.62
+    },
+    {
+      "num_slices_M": 8,
+      "qps": 130.96,
+      "slice_prune_pct": 77.06
+    }
+  ],
+  "e9_nsight_compute_pmu": {
+    "A100_80GB": {
+      "crest": {
+        "ncu_status": "MEASURED_SILICON_PMU",
+        "dram_bytes_mb": 4.085,
+        "avg_l2_hit_rate_pct": 89.09,
+        "warp_active_lanes_of_32": 27.88,
+        "warp_efficiency_pct": 87.11
+      },
+      "uncompressed": {
+        "ncu_status": "MEASURED_SILICON_PMU",
+        "dram_bytes_mb": 335.857,
+        "avg_l2_hit_rate_pct": 62.03,
+        "warp_active_lanes_of_32": 31.34,
+        "warp_efficiency_pct": 97.95
+      }
+    },
+    "RTX4080_16GB": {
+      "crest": {
+        "ncu_status": "MEASURED_SILICON_PMU",
+        "dram_bytes_mb": 4.081,
+        "avg_l2_hit_rate_pct": 80.61,
+        "warp_active_lanes_of_32": 30.79,
+        "warp_efficiency_pct": 96.21
+      },
+      "uncompressed": {
+        "ncu_status": "MEASURED_SILICON_PMU",
+        "dram_bytes_mb": 335.116,
+        "avg_l2_hit_rate_pct": 53.79,
+        "warp_active_lanes_of_32": 31.54,
+        "warp_efficiency_pct": 98.55
+      }
+    }
+  }
+}

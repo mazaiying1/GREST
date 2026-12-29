@@ -1,0 +1,1166 @@
+{
+  "timestamp": "2026-12-28T04:55:47",
+  "num_queries_per_dataset": {
+    "ExplaGraphs": 100,
+    "WebQSP": 100,
+    "CWQ": 100,
+    "HotpotQA-KG": 100,
+    "2WikiMQA-KG": 100,
+    "MuSiQue-KG": 100,
+    "OGB-ArXiv": 100
+  },
+  "primary_llm": "Qwen2.5-7B-Instruct",
+  "secondary_llm": "Llama-3.1-8B-Instruct",
+  "datasets": {
+    "ExplaGraphs": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 86.0,
+        "em_pct": 86.0,
+        "f1_pct": 86.0,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 31.37,
+        "total_ttft_ms": 31.37
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 79.0,
+        "em_pct": 79.0,
+        "f1_pct": 79.0,
+        "evidence_recall_pct": 10.38,
+        "retrieval_ms": 0.092,
+        "llm_prefill_ms": 31.43,
+        "total_ttft_ms": 31.53
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 78.0,
+        "em_pct": 77.0,
+        "f1_pct": 77.0,
+        "evidence_recall_pct": 21.34,
+        "retrieval_ms": 0.107,
+        "llm_prefill_ms": 34.32,
+        "total_ttft_ms": 34.43
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 82.0,
+        "em_pct": 76.0,
+        "f1_pct": 76.0,
+        "evidence_recall_pct": 1.01,
+        "retrieval_ms": 0.173,
+        "llm_prefill_ms": 30.91,
+        "total_ttft_ms": 31.08
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 82.0,
+        "em_pct": 73.0,
+        "f1_pct": 73.0,
+        "evidence_recall_pct": 0.78,
+        "retrieval_ms": 7.567,
+        "llm_prefill_ms": 31.02,
+        "total_ttft_ms": 38.59
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 72.0,
+        "em_pct": 72.0,
+        "f1_pct": 72.0,
+        "evidence_recall_pct": 19.28,
+        "retrieval_ms": 5.482,
+        "llm_prefill_ms": 34.13,
+        "total_ttft_ms": 39.61
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 82.0,
+        "em_pct": 73.0,
+        "f1_pct": 73.0,
+        "evidence_recall_pct": 0.78,
+        "retrieval_ms": 8.515,
+        "llm_prefill_ms": 31.13,
+        "total_ttft_ms": 39.64
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 74.0,
+        "em_pct": 74.0,
+        "f1_pct": 74.0,
+        "evidence_recall_pct": 17.33,
+        "retrieval_ms": 41.658,
+        "llm_prefill_ms": 34.14,
+        "total_ttft_ms": 75.8
+      }
+    },
+    "WebQSP": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 52.0,
+        "em_pct": 19.0,
+        "f1_pct": 37.51,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 31.19,
+        "total_ttft_ms": 31.19
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 44.0,
+        "em_pct": 22.0,
+        "f1_pct": 36.37,
+        "evidence_recall_pct": 4.07,
+        "retrieval_ms": 7.083,
+        "llm_prefill_ms": 31.37,
+        "total_ttft_ms": 38.45
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 52.0,
+        "em_pct": 22.0,
+        "f1_pct": 36.35,
+        "evidence_recall_pct": 16.13,
+        "retrieval_ms": 1.508,
+        "llm_prefill_ms": 36.23,
+        "total_ttft_ms": 37.74
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 51.0,
+        "em_pct": 20.0,
+        "f1_pct": 39.2,
+        "evidence_recall_pct": 1.7,
+        "retrieval_ms": 0.221,
+        "llm_prefill_ms": 31.37,
+        "total_ttft_ms": 31.59
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 49.0,
+        "em_pct": 17.0,
+        "f1_pct": 36.03,
+        "evidence_recall_pct": 2.82,
+        "retrieval_ms": 650.967,
+        "llm_prefill_ms": 31.24,
+        "total_ttft_ms": 682.21
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 49.0,
+        "em_pct": 19.0,
+        "f1_pct": 37.11,
+        "evidence_recall_pct": 23.15,
+        "retrieval_ms": 232.147,
+        "llm_prefill_ms": 35.21,
+        "total_ttft_ms": 267.36
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 50.0,
+        "em_pct": 18.0,
+        "f1_pct": 36.59,
+        "evidence_recall_pct": 2.82,
+        "retrieval_ms": 15.28,
+        "llm_prefill_ms": 31.04,
+        "total_ttft_ms": 46.32
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 51.0,
+        "em_pct": 25.0,
+        "f1_pct": 39.71,
+        "evidence_recall_pct": 18.48,
+        "retrieval_ms": 18.408,
+        "llm_prefill_ms": 36.99,
+        "total_ttft_ms": 55.4
+      }
+    },
+    "CWQ": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 35.0,
+        "em_pct": 23.0,
+        "f1_pct": 34.78,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 31.0,
+        "total_ttft_ms": 31.0
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 31.0,
+        "em_pct": 18.0,
+        "f1_pct": 32.39,
+        "evidence_recall_pct": 4.0,
+        "retrieval_ms": 5.936,
+        "llm_prefill_ms": 31.07,
+        "total_ttft_ms": 37.01
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 29.0,
+        "em_pct": 19.0,
+        "f1_pct": 29.07,
+        "evidence_recall_pct": 21.92,
+        "retrieval_ms": 1.281,
+        "llm_prefill_ms": 34.51,
+        "total_ttft_ms": 35.8
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 32.0,
+        "em_pct": 22.0,
+        "f1_pct": 34.27,
+        "evidence_recall_pct": 1.5,
+        "retrieval_ms": 0.212,
+        "llm_prefill_ms": 31.18,
+        "total_ttft_ms": 31.4
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 33.0,
+        "em_pct": 26.0,
+        "f1_pct": 35.59,
+        "evidence_recall_pct": 2.75,
+        "retrieval_ms": 540.764,
+        "llm_prefill_ms": 31.25,
+        "total_ttft_ms": 572.02
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 34.0,
+        "em_pct": 23.0,
+        "f1_pct": 33.63,
+        "evidence_recall_pct": 29.83,
+        "retrieval_ms": 199.51,
+        "llm_prefill_ms": 34.13,
+        "total_ttft_ms": 233.64
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 33.0,
+        "em_pct": 26.0,
+        "f1_pct": 36.09,
+        "evidence_recall_pct": 2.75,
+        "retrieval_ms": 18.758,
+        "llm_prefill_ms": 31.01,
+        "total_ttft_ms": 49.77
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 33.0,
+        "em_pct": 23.0,
+        "f1_pct": 34.68,
+        "evidence_recall_pct": 25.25,
+        "retrieval_ms": 19.815,
+        "llm_prefill_ms": 34.74,
+        "total_ttft_ms": 54.56
+      }
+    },
+    "HotpotQA-KG": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 24.0,
+        "em_pct": 14.0,
+        "f1_pct": 20.11,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 31.01,
+        "total_ttft_ms": 31.01
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 48.0,
+        "em_pct": 23.0,
+        "f1_pct": 35.67,
+        "evidence_recall_pct": 40.93,
+        "retrieval_ms": 0.138,
+        "llm_prefill_ms": 48.44,
+        "total_ttft_ms": 48.58
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 36.0,
+        "em_pct": 24.0,
+        "f1_pct": 33.0,
+        "evidence_recall_pct": 60.34,
+        "retrieval_ms": 0.163,
+        "llm_prefill_ms": 57.43,
+        "total_ttft_ms": 57.59
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 34.0,
+        "em_pct": 20.0,
+        "f1_pct": 29.82,
+        "evidence_recall_pct": 12.43,
+        "retrieval_ms": 0.407,
+        "llm_prefill_ms": 33.17,
+        "total_ttft_ms": 33.58
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 35.0,
+        "em_pct": 21.0,
+        "f1_pct": 32.49,
+        "evidence_recall_pct": 14.31,
+        "retrieval_ms": 23.678,
+        "llm_prefill_ms": 33.74,
+        "total_ttft_ms": 57.41
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 43.0,
+        "em_pct": 27.0,
+        "f1_pct": 39.16,
+        "evidence_recall_pct": 62.23,
+        "retrieval_ms": 13.991,
+        "llm_prefill_ms": 54.61,
+        "total_ttft_ms": 68.6
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 35.0,
+        "em_pct": 21.0,
+        "f1_pct": 32.49,
+        "evidence_recall_pct": 14.07,
+        "retrieval_ms": 30.031,
+        "llm_prefill_ms": 33.69,
+        "total_ttft_ms": 63.72
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 42.0,
+        "em_pct": 30.0,
+        "f1_pct": 40.55,
+        "evidence_recall_pct": 61.26,
+        "retrieval_ms": 15.76,
+        "llm_prefill_ms": 55.63,
+        "total_ttft_ms": 71.39
+      }
+    },
+    "2WikiMQA-KG": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 20.0,
+        "em_pct": 16.0,
+        "f1_pct": 22.06,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 31.46,
+        "total_ttft_ms": 31.46
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 39.0,
+        "em_pct": 28.0,
+        "f1_pct": 35.35,
+        "evidence_recall_pct": 43.92,
+        "retrieval_ms": 0.181,
+        "llm_prefill_ms": 50.48,
+        "total_ttft_ms": 50.66
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 30.0,
+        "em_pct": 23.0,
+        "f1_pct": 28.62,
+        "evidence_recall_pct": 58.55,
+        "retrieval_ms": 0.17,
+        "llm_prefill_ms": 60.43,
+        "total_ttft_ms": 60.6
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 29.0,
+        "em_pct": 23.0,
+        "f1_pct": 28.26,
+        "evidence_recall_pct": 10.9,
+        "retrieval_ms": 0.363,
+        "llm_prefill_ms": 33.68,
+        "total_ttft_ms": 34.05
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 26.0,
+        "em_pct": 19.0,
+        "f1_pct": 25.18,
+        "evidence_recall_pct": 10.65,
+        "retrieval_ms": 22.852,
+        "llm_prefill_ms": 34.93,
+        "total_ttft_ms": 57.78
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 36.0,
+        "em_pct": 26.0,
+        "f1_pct": 32.55,
+        "evidence_recall_pct": 52.64,
+        "retrieval_ms": 15.877,
+        "llm_prefill_ms": 55.54,
+        "total_ttft_ms": 71.41
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 26.0,
+        "em_pct": 19.0,
+        "f1_pct": 24.98,
+        "evidence_recall_pct": 10.55,
+        "retrieval_ms": 20.792,
+        "llm_prefill_ms": 34.66,
+        "total_ttft_ms": 55.45
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 39.0,
+        "em_pct": 29.0,
+        "f1_pct": 35.97,
+        "evidence_recall_pct": 53.05,
+        "retrieval_ms": 15.581,
+        "llm_prefill_ms": 58.5,
+        "total_ttft_ms": 74.08
+      }
+    },
+    "MuSiQue-KG": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 3.0,
+        "em_pct": 2.0,
+        "f1_pct": 8.36,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 31.39,
+        "total_ttft_ms": 31.39
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 9.0,
+        "em_pct": 4.0,
+        "f1_pct": 12.64,
+        "evidence_recall_pct": 27.19,
+        "retrieval_ms": 0.146,
+        "llm_prefill_ms": 45.76,
+        "total_ttft_ms": 45.9
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 9.0,
+        "em_pct": 4.0,
+        "f1_pct": 12.24,
+        "evidence_recall_pct": 42.97,
+        "retrieval_ms": 0.164,
+        "llm_prefill_ms": 56.52,
+        "total_ttft_ms": 56.68
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 8.0,
+        "em_pct": 2.0,
+        "f1_pct": 12.61,
+        "evidence_recall_pct": 7.6,
+        "retrieval_ms": 0.361,
+        "llm_prefill_ms": 32.57,
+        "total_ttft_ms": 32.93
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 6.0,
+        "em_pct": 1.0,
+        "f1_pct": 11.75,
+        "evidence_recall_pct": 5.6,
+        "retrieval_ms": 27.789,
+        "llm_prefill_ms": 32.51,
+        "total_ttft_ms": 60.29
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 10.0,
+        "em_pct": 4.0,
+        "f1_pct": 11.0,
+        "evidence_recall_pct": 45.86,
+        "retrieval_ms": 15.308,
+        "llm_prefill_ms": 53.21,
+        "total_ttft_ms": 68.52
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 6.0,
+        "em_pct": 1.0,
+        "f1_pct": 11.75,
+        "evidence_recall_pct": 5.6,
+        "retrieval_ms": 23.76,
+        "llm_prefill_ms": 32.3,
+        "total_ttft_ms": 56.06
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 11.0,
+        "em_pct": 6.0,
+        "f1_pct": 14.12,
+        "evidence_recall_pct": 46.85,
+        "retrieval_ms": 15.781,
+        "llm_prefill_ms": 54.91,
+        "total_ttft_ms": 70.69
+      }
+    },
+    "OGB-ArXiv": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 1.48,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 31.28,
+        "total_ttft_ms": 31.28
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 1.62,
+        "evidence_recall_pct": 99.0,
+        "retrieval_ms": 3.006,
+        "llm_prefill_ms": 50.0,
+        "total_ttft_ms": 53.01
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 1.23,
+        "evidence_recall_pct": 100.0,
+        "retrieval_ms": 0.732,
+        "llm_prefill_ms": 50.16,
+        "total_ttft_ms": 50.89
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 0.9,
+        "evidence_recall_pct": 65.0,
+        "retrieval_ms": 0.307,
+        "llm_prefill_ms": 31.35,
+        "total_ttft_ms": 31.66
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 1.11,
+        "evidence_recall_pct": 95.0,
+        "retrieval_ms": 887.659,
+        "llm_prefill_ms": 31.34,
+        "total_ttft_ms": 919.0
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 0.97,
+        "evidence_recall_pct": 99.0,
+        "retrieval_ms": 205.002,
+        "llm_prefill_ms": 50.03,
+        "total_ttft_ms": 255.04
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 1.11,
+        "evidence_recall_pct": 95.0,
+        "retrieval_ms": 16.059,
+        "llm_prefill_ms": 31.45,
+        "total_ttft_ms": 47.51
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 0.81,
+        "evidence_recall_pct": 98.0,
+        "retrieval_ms": 20.95,
+        "llm_prefill_ms": 50.46,
+        "total_ttft_ms": 71.41
+      }
+    }
+  },
+  "llama3_datasets": {
+    "ExplaGraphs": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 56.0,
+        "em_pct": 56.0,
+        "f1_pct": 56.0,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 35.82,
+        "total_ttft_ms": 35.82
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 49.0,
+        "em_pct": 49.0,
+        "f1_pct": 49.0,
+        "evidence_recall_pct": 10.38,
+        "retrieval_ms": 0.092,
+        "llm_prefill_ms": 35.59,
+        "total_ttft_ms": 35.68
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 50.0,
+        "em_pct": 50.0,
+        "f1_pct": 50.0,
+        "evidence_recall_pct": 21.34,
+        "retrieval_ms": 0.107,
+        "llm_prefill_ms": 40.8,
+        "total_ttft_ms": 40.91
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 52.0,
+        "em_pct": 52.0,
+        "f1_pct": 52.0,
+        "evidence_recall_pct": 1.01,
+        "retrieval_ms": 0.173,
+        "llm_prefill_ms": 35.68,
+        "total_ttft_ms": 35.85
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 53.0,
+        "em_pct": 53.0,
+        "f1_pct": 53.0,
+        "evidence_recall_pct": 0.78,
+        "retrieval_ms": 7.567,
+        "llm_prefill_ms": 35.6,
+        "total_ttft_ms": 43.17
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 47.0,
+        "em_pct": 46.0,
+        "f1_pct": 46.22,
+        "evidence_recall_pct": 19.28,
+        "retrieval_ms": 5.482,
+        "llm_prefill_ms": 40.67,
+        "total_ttft_ms": 46.16
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 53.0,
+        "em_pct": 53.0,
+        "f1_pct": 53.0,
+        "evidence_recall_pct": 0.78,
+        "retrieval_ms": 8.515,
+        "llm_prefill_ms": 35.67,
+        "total_ttft_ms": 44.18
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 47.0,
+        "em_pct": 46.0,
+        "f1_pct": 46.22,
+        "evidence_recall_pct": 17.33,
+        "retrieval_ms": 41.658,
+        "llm_prefill_ms": 40.81,
+        "total_ttft_ms": 82.47
+      }
+    },
+    "WebQSP": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 44.0,
+        "em_pct": 17.0,
+        "f1_pct": 39.4,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 34.98,
+        "total_ttft_ms": 34.98
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 45.0,
+        "em_pct": 10.0,
+        "f1_pct": 34.26,
+        "evidence_recall_pct": 4.07,
+        "retrieval_ms": 7.083,
+        "llm_prefill_ms": 35.75,
+        "total_ttft_ms": 42.83
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 46.0,
+        "em_pct": 10.0,
+        "f1_pct": 33.99,
+        "evidence_recall_pct": 16.13,
+        "retrieval_ms": 1.508,
+        "llm_prefill_ms": 41.95,
+        "total_ttft_ms": 43.46
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 45.0,
+        "em_pct": 14.0,
+        "f1_pct": 39.21,
+        "evidence_recall_pct": 1.7,
+        "retrieval_ms": 0.221,
+        "llm_prefill_ms": 34.51,
+        "total_ttft_ms": 34.73
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 47.0,
+        "em_pct": 14.0,
+        "f1_pct": 40.6,
+        "evidence_recall_pct": 2.82,
+        "retrieval_ms": 650.967,
+        "llm_prefill_ms": 34.64,
+        "total_ttft_ms": 685.6
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 45.0,
+        "em_pct": 12.0,
+        "f1_pct": 33.63,
+        "evidence_recall_pct": 23.15,
+        "retrieval_ms": 232.147,
+        "llm_prefill_ms": 40.34,
+        "total_ttft_ms": 272.48
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 46.0,
+        "em_pct": 14.0,
+        "f1_pct": 40.33,
+        "evidence_recall_pct": 2.82,
+        "retrieval_ms": 15.28,
+        "llm_prefill_ms": 34.65,
+        "total_ttft_ms": 49.93
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 48.0,
+        "em_pct": 13.0,
+        "f1_pct": 36.02,
+        "evidence_recall_pct": 18.48,
+        "retrieval_ms": 18.408,
+        "llm_prefill_ms": 42.18,
+        "total_ttft_ms": 60.59
+      }
+    },
+    "CWQ": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 35.0,
+        "em_pct": 16.0,
+        "f1_pct": 34.23,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 34.56,
+        "total_ttft_ms": 34.56
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 31.0,
+        "em_pct": 6.0,
+        "f1_pct": 25.67,
+        "evidence_recall_pct": 4.0,
+        "retrieval_ms": 5.936,
+        "llm_prefill_ms": 35.43,
+        "total_ttft_ms": 41.36
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 32.0,
+        "em_pct": 7.0,
+        "f1_pct": 26.57,
+        "evidence_recall_pct": 21.92,
+        "retrieval_ms": 1.281,
+        "llm_prefill_ms": 40.67,
+        "total_ttft_ms": 41.95
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 32.0,
+        "em_pct": 15.0,
+        "f1_pct": 33.14,
+        "evidence_recall_pct": 1.5,
+        "retrieval_ms": 0.212,
+        "llm_prefill_ms": 34.73,
+        "total_ttft_ms": 34.94
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 33.0,
+        "em_pct": 15.0,
+        "f1_pct": 33.52,
+        "evidence_recall_pct": 2.75,
+        "retrieval_ms": 540.764,
+        "llm_prefill_ms": 34.62,
+        "total_ttft_ms": 575.39
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 33.0,
+        "em_pct": 7.0,
+        "f1_pct": 27.94,
+        "evidence_recall_pct": 29.83,
+        "retrieval_ms": 199.51,
+        "llm_prefill_ms": 40.2,
+        "total_ttft_ms": 239.71
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 33.0,
+        "em_pct": 15.0,
+        "f1_pct": 33.52,
+        "evidence_recall_pct": 2.75,
+        "retrieval_ms": 18.758,
+        "llm_prefill_ms": 34.78,
+        "total_ttft_ms": 53.54
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 38.0,
+        "em_pct": 8.0,
+        "f1_pct": 31.57,
+        "evidence_recall_pct": 25.25,
+        "retrieval_ms": 19.815,
+        "llm_prefill_ms": 40.9,
+        "total_ttft_ms": 60.71
+      }
+    },
+    "HotpotQA-KG": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 27.0,
+        "em_pct": 10.0,
+        "f1_pct": 21.21,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 34.99,
+        "total_ttft_ms": 34.99
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 45.0,
+        "em_pct": 3.0,
+        "f1_pct": 27.42,
+        "evidence_recall_pct": 40.93,
+        "retrieval_ms": 0.138,
+        "llm_prefill_ms": 52.71,
+        "total_ttft_ms": 52.84
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 33.0,
+        "em_pct": 1.0,
+        "f1_pct": 23.05,
+        "evidence_recall_pct": 60.34,
+        "retrieval_ms": 0.163,
+        "llm_prefill_ms": 65.46,
+        "total_ttft_ms": 65.62
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 34.0,
+        "em_pct": 6.0,
+        "f1_pct": 24.16,
+        "evidence_recall_pct": 12.43,
+        "retrieval_ms": 0.407,
+        "llm_prefill_ms": 38.0,
+        "total_ttft_ms": 38.41
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 39.0,
+        "em_pct": 6.0,
+        "f1_pct": 26.5,
+        "evidence_recall_pct": 14.31,
+        "retrieval_ms": 23.678,
+        "llm_prefill_ms": 38.38,
+        "total_ttft_ms": 62.06
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 39.0,
+        "em_pct": 3.0,
+        "f1_pct": 27.91,
+        "evidence_recall_pct": 62.23,
+        "retrieval_ms": 13.991,
+        "llm_prefill_ms": 60.18,
+        "total_ttft_ms": 74.17
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 38.0,
+        "em_pct": 5.0,
+        "f1_pct": 25.83,
+        "evidence_recall_pct": 14.07,
+        "retrieval_ms": 30.031,
+        "llm_prefill_ms": 38.41,
+        "total_ttft_ms": 68.44
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 41.0,
+        "em_pct": 5.0,
+        "f1_pct": 29.12,
+        "evidence_recall_pct": 61.26,
+        "retrieval_ms": 15.76,
+        "llm_prefill_ms": 62.55,
+        "total_ttft_ms": 78.31
+      }
+    },
+    "2WikiMQA-KG": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 26.0,
+        "em_pct": 7.0,
+        "f1_pct": 21.46,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 34.9,
+        "total_ttft_ms": 34.9
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 32.0,
+        "em_pct": 5.0,
+        "f1_pct": 24.15,
+        "evidence_recall_pct": 43.92,
+        "retrieval_ms": 0.181,
+        "llm_prefill_ms": 54.63,
+        "total_ttft_ms": 54.81
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 28.0,
+        "em_pct": 3.0,
+        "f1_pct": 21.24,
+        "evidence_recall_pct": 58.55,
+        "retrieval_ms": 0.17,
+        "llm_prefill_ms": 66.64,
+        "total_ttft_ms": 66.81
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 29.0,
+        "em_pct": 7.0,
+        "f1_pct": 21.91,
+        "evidence_recall_pct": 10.9,
+        "retrieval_ms": 0.363,
+        "llm_prefill_ms": 38.5,
+        "total_ttft_ms": 38.86
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 31.0,
+        "em_pct": 8.0,
+        "f1_pct": 22.44,
+        "evidence_recall_pct": 10.65,
+        "retrieval_ms": 22.852,
+        "llm_prefill_ms": 39.83,
+        "total_ttft_ms": 62.69
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 33.0,
+        "em_pct": 5.0,
+        "f1_pct": 23.82,
+        "evidence_recall_pct": 52.64,
+        "retrieval_ms": 15.877,
+        "llm_prefill_ms": 60.6,
+        "total_ttft_ms": 76.48
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 30.0,
+        "em_pct": 8.0,
+        "f1_pct": 21.54,
+        "evidence_recall_pct": 10.55,
+        "retrieval_ms": 20.792,
+        "llm_prefill_ms": 39.29,
+        "total_ttft_ms": 60.08
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 31.0,
+        "em_pct": 6.0,
+        "f1_pct": 23.18,
+        "evidence_recall_pct": 53.05,
+        "retrieval_ms": 15.581,
+        "llm_prefill_ms": 63.16,
+        "total_ttft_ms": 78.74
+      }
+    },
+    "MuSiQue-KG": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 6.0,
+        "em_pct": 2.0,
+        "f1_pct": 8.52,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 34.71,
+        "total_ttft_ms": 34.71
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 15.0,
+        "em_pct": 2.0,
+        "f1_pct": 13.77,
+        "evidence_recall_pct": 27.19,
+        "retrieval_ms": 0.146,
+        "llm_prefill_ms": 50.62,
+        "total_ttft_ms": 50.76
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 13.0,
+        "em_pct": 1.0,
+        "f1_pct": 12.52,
+        "evidence_recall_pct": 42.97,
+        "retrieval_ms": 0.164,
+        "llm_prefill_ms": 64.99,
+        "total_ttft_ms": 65.15
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 13.0,
+        "em_pct": 0.0,
+        "f1_pct": 10.15,
+        "evidence_recall_pct": 7.6,
+        "retrieval_ms": 0.361,
+        "llm_prefill_ms": 37.49,
+        "total_ttft_ms": 37.86
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 15.0,
+        "em_pct": 0.0,
+        "f1_pct": 10.37,
+        "evidence_recall_pct": 5.6,
+        "retrieval_ms": 27.789,
+        "llm_prefill_ms": 37.18,
+        "total_ttft_ms": 64.97
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 14.0,
+        "em_pct": 2.0,
+        "f1_pct": 13.32,
+        "evidence_recall_pct": 45.86,
+        "retrieval_ms": 15.308,
+        "llm_prefill_ms": 58.73,
+        "total_ttft_ms": 74.04
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 14.0,
+        "em_pct": 0.0,
+        "f1_pct": 9.62,
+        "evidence_recall_pct": 5.6,
+        "retrieval_ms": 23.76,
+        "llm_prefill_ms": 37.08,
+        "total_ttft_ms": 60.84
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 15.0,
+        "em_pct": 3.0,
+        "f1_pct": 12.72,
+        "evidence_recall_pct": 46.85,
+        "retrieval_ms": 15.781,
+        "llm_prefill_ms": 61.82,
+        "total_ttft_ms": 77.61
+      }
+    },
+    "OGB-ArXiv": {
+      "Closed-Book": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 2.51,
+        "evidence_recall_pct": 0.0,
+        "retrieval_ms": 0.0,
+        "llm_prefill_ms": 34.16,
+        "total_ttft_ms": 34.16
+      },
+      "Dense-RAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 1.0,
+        "em_pct": 0.0,
+        "f1_pct": 1.87,
+        "evidence_recall_pct": 99.0,
+        "retrieval_ms": 2.509,
+        "llm_prefill_ms": 53.38,
+        "total_ttft_ms": 55.89
+      },
+      "LightRAG": {
+        "num_queries": 100,
+        "hit_at_1_pct": 1.0,
+        "em_pct": 0.0,
+        "f1_pct": 1.39,
+        "evidence_recall_pct": 100.0,
+        "retrieval_ms": 0.717,
+        "llm_prefill_ms": 53.12,
+        "total_ttft_ms": 53.84
+      },
+      "Approx-HNSW-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 1.0,
+        "em_pct": 0.0,
+        "f1_pct": 2.58,
+        "evidence_recall_pct": 63.0,
+        "retrieval_ms": 0.323,
+        "llm_prefill_ms": 35.0,
+        "total_ttft_ms": 35.32
+      },
+      "G-Retriever": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 1.79,
+        "evidence_recall_pct": 95.0,
+        "retrieval_ms": 893.736,
+        "llm_prefill_ms": 40.39,
+        "total_ttft_ms": 934.13
+      },
+      "HippoRAG-2": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 0.64,
+        "evidence_recall_pct": 99.0,
+        "retrieval_ms": 218.91,
+        "llm_prefill_ms": 53.04,
+        "total_ttft_ms": 271.95
+      },
+      "CREST-PCST": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 1.79,
+        "evidence_recall_pct": 95.0,
+        "retrieval_ms": 16.404,
+        "llm_prefill_ms": 44.14,
+        "total_ttft_ms": 60.55
+      },
+      "CREST-PPR": {
+        "num_queries": 100,
+        "hit_at_1_pct": 0.0,
+        "em_pct": 0.0,
+        "f1_pct": 0.88,
+        "evidence_recall_pct": 98.0,
+        "retrieval_ms": 20.95,
+        "llm_prefill_ms": 54.73,
+        "total_ttft_ms": 75.68
+      }
+    }
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "timestamp": "2026-12-28T03:49:05",
+  "e3a_vram_budget_sweep_wikikg2": [
+    {
+      "budget_gb": 3.5,
+      "CREST": {
+        "status": "OK",
+        "device": "cuda:0",
+        "tiered_host_uva": true,
+        "vram_gb": 2.86,
+        "qps": 15.27
+      },
+      "G-Retriever_status": "OOM",
+      "ExactGPU_status": "OOM"
+    },
+    {
+      "budget_gb": 4.0,
+      "CREST": {
+        "status": "OK",
+        "device": "cuda:0",
+        "tiered_host_uva": true,
+        "vram_gb": 2.86,
+        "qps": 15.39
+      },
+      "G-Retriever_status": "OOM",
+      "ExactGPU_status": "OOM"
+    },
+    {
+      "budget_gb": 6.0,
+      "CREST": {
+        "status": "OK",
+        "device": "cuda:0",
+        "tiered_host_uva": true,
+        "vram_gb": 2.86,
+        "qps": 15.39
+      },
+      "G-Retriever_status": "OOM",
+      "ExactGPU_status": "OK"
+    },
+    {
+      "budget_gb": 8.0,
+      "CREST": {
+        "status": "OK",
+        "device": "cuda:0",
+        "tiered_host_uva": true,
+        "vram_gb": 2.86,
+        "qps": 15.31
+      },
+      "G-Retriever_status": "OOM",
+      "ExactGPU_status": "OK"
+    },
+    {
+      "budget_gb": 12.0,
+      "CREST": {
+        "status": "OK",
+        "device": "cuda:0",
+        "tiered_host_uva": false,
+        "vram_gb": 7.776,
+        "qps": 15.3
+      },
+      "G-Retriever_status": "OOM",
+      "ExactGPU_status": "OK"
+    },
+    {
+      "budget_gb": 16.0,
+      "CREST": {
+        "status": "OK",
+        "device": "cuda:0",
+        "tiered_host_uva": false,
+        "vram_gb": 7.776,
+        "qps": 15.33
+      },
+      "G-Retriever_status": "OOM",
+      "ExactGPU_status": "OK"
+    },
+    {
+      "budget_gb": 32.0,
+      "CREST": {
+        "status": "OK",
+        "device": "cuda:1",
+        "tiered_host_uva": false,
+        "vram_gb": 7.775,
+        "qps": 9.33
+      },
+      "G-Retriever_status": "OOM",
+      "ExactGPU_status": "OK"
+    },
+    {
+      "budget_gb": 80.0,
+      "CREST": {
+        "status": "OK",
+        "device": "cuda:1",
+        "tiered_host_uva": false,
+        "vram_gb": 7.775,
+        "qps": 9.35
+      },
+      "G-Retriever_status": "OK",
+      "ExactGPU_status": "OK"
+    }
+  ],
+  "e3b_million_node_scaling": [
+    {
+      "nodes_millions": 1.0,
+      "edges_millions": 6.0,
+      "raw_pyg_fp32_gb": 26.79,
+      "raw_pyg_fp16_gb": 13.44,
+      "gretriever_a100_80gb_status": "OK",
+      "gretriever_4080_16gb_status": "OK",
+      "crest_a100": {
+        "vram_gb": 3.253,
+        "qps": 37.74,
+        "status": "OK"
+      },
+      "crest_rtx4080_16gb": {
+        "status": "OK",
+        "vram_gb": 3.253,
+        "tiered_uva": false,
+        "qps": 38.9
+      }
+    },
+    {
+      "nodes_millions": 2.5,
+      "edges_millions": 15.0,
+      "raw_pyg_fp32_gb": 66.98,
+      "raw_pyg_fp16_gb": 33.6,
+      "gretriever_a100_80gb_status": "OK",
+      "gretriever_4080_16gb_status": "OOM",
+      "crest_a100": {
+        "vram_gb": 7.767,
+        "qps": 10.0,
+        "status": "OK"
+      },
+      "crest_rtx4080_16gb": {
+        "status": "OK",
+        "vram_gb": 7.767,
+        "tiered_uva": false,
+        "qps": 16.0
+      }
+    },
+    {
+      "nodes_millions": 5.0,
+      "edges_millions": 30.0,
+      "raw_pyg_fp32_gb": 133.96,
+      "raw_pyg_fp16_gb": 67.2,
+      "gretriever_a100_80gb_status": "OK",
+      "gretriever_4080_16gb_status": "OOM",
+      "crest_a100": {
+        "vram_gb": 15.27,
+        "qps": 5.12,
+        "status": "OK"
+      },
+      "crest_rtx4080_16gb": {
+        "status": "OK",
+        "vram_gb": 5.601,
+        "tiered_uva": true,
+        "qps": 8.23
+      }
+    },
+    {
+      "nodes_millions": 8.0,
+      "edges_millions": 48.0,
+      "raw_pyg_fp32_gb": 214.34,
+      "raw_pyg_fp16_gb": 107.53,
+      "gretriever_a100_80gb_status": "OOM",
+      "gretriever_4080_16gb_status": "OOM",
+      "crest_a100": {
+        "vram_gb": 24.287,
+        "qps": 4.4,
+        "status": "OK"
+      },
+      "crest_rtx4080_16gb": {
+        "status": "OK",
+        "vram_gb": 8.903,
+        "tiered_uva": true,
+        "qps": 6.59
+      }
+    },
+    {
+      "nodes_millions": 11.0,
+      "edges_millions": 66.0,
+      "raw_pyg_fp32_gb": 294.72,
+      "raw_pyg_fp16_gb": 147.85,
+      "gretriever_a100_80gb_status": "OOM",
+      "gretriever_4080_16gb_status": "OOM",
+      "crest_a100": {
+        "vram_gb": 33.314,
+        "qps": 3.9,
+        "status": "OK"
+      },
+      "crest_rtx4080_16gb": {
+        "status": "OK",
+        "vram_gb": 12.208,
+        "tiered_uva": true,
+        "qps": 5.35
+      }
+    }
+  ],
+  "hardware_profiles_zero_leakage": {
+    "cuda:0_rtx4080": {
+      "device_str": "cuda:0",
+      "device_name": "NVIDIA GeForce RTX 4080",
+      "l2_cache_bytes": 67108864,
+      "total_vram_bytes": 16718168064,
+      "c0_launch_ms": 2.205804831205974,
+      "c1_per_pos_query_ms": 6.599129874176586,
+      "alpha_l2_ms_per_gb": 0.168,
+      "beta_hbm_ms_per_gb": 0.6,
+      "beta_pcie_ms_per_gb": 45.0,
+      "delta_ws_l2_ms_per_gb": 0.0125,
+      "delta_ws_hbm_ms_per_gb": 0.0,
+      "gamma_horizon_ms_per_kedge": 0.0,
+      "gamma_solver_ms_per_kedge": 0.65309,
+      "calib_r2": 0.9997
+    },
+    "cuda:1_a100": {
+      "device_str": "cuda:1",
+      "device_name": "NVIDIA A100 80GB PCIe",
+      "l2_cache_bytes": 41943040,
+      "total_vram_bytes": 85094825984,
+      "c0_launch_ms": 1.1076930983302025,
+      "c1_per_pos_query_ms": 0.5641445466560233,
+      "alpha_l2_ms_per_gb": 0.168,
+      "beta_hbm_ms_per_gb": 0.6,
+      "beta_pcie_ms_per_gb": 45.0,
+      "delta_ws_l2_ms_per_gb": 0.0,
+      "delta_ws_hbm_ms_per_gb": 0.0,
+      "gamma_horizon_ms_per_kedge": 0.0,
+      "gamma_solver_ms_per_kedge": 0.39484,
+      "calib_r2": 0.9999
+    }
+  },
+  "e4a_dual_gpu_retrieval": {
+    "CWQ": {
+      "uniform": {
+        "Single-RTX4080": {
+          "qps": 48.12,
+          "imbalance_ratio": 1.0,
+          "split_4080": 1.0
+        },
+        "Single-A100": {
+          "qps": 132.76,
+          "imbalance_ratio": 1.0,
+          "split_4080": 0.0
+        },
+        "Static-50-50": {
+          "qps": 107.0,
+          "imbalance_ratio": 2.127,
+          "split_4080": 0.5
+        },
+        "Static-HBM-BW-Split": {
+          "qps": 171.12,
+          "imbalance_ratio": 1.078,
+          "split_4080": 0.266
+        },
+        "Static-TFLOPS-Split": {
+          "qps": 73.33,
+          "imbalance_ratio": 4.564,
+          "split_4080": 0.715
+        },
+        "CREST-CostModel-NoRot": {
+          "qps": 173.82,
+          "imbalance_ratio": 1.066,
+          "split_4080": 0.27
+        },
+        "CREST-DualGPU-Full": {
+          "qps": 165.08,
+          "imbalance_ratio": 1.168,
+          "split_4080": 0.27
+        }
+      },
+      "skewed_hub_burst": {
+        "Single-RTX4080": {
+          "qps": 29.76,
+          "imbalance_ratio": 1.0,
+          "split_4080": 1.0
+        },
+        "Single-A100": {
+          "qps": 68.72,
+          "imbalance_ratio": 1.0,
+          "split_4080": 0.0
+        },
+        "Static-50-50": {
+          "qps": 41.22,
+          "imbalance_ratio": 7.715,
+          "split_4080": 0.5
+        },
+        "Static-HBM-BW-Split": {
+          "qps": 76.06,
+          "imbalance_ratio": 1.532,
+          "split_4080": 0.266
+        },
+        "Static-TFLOPS-Split": {
+          "qps": 35.12,
+          "imbalance_ratio": 16.756,
+          "split_4080": 0.715
+        },
+        "CREST-CostModel-NoRot": {
+          "qps": 74.96,
+          "imbalance_ratio": 1.559,
+          "split_4080": 0.27
+        },
+        "CREST-DualGPU-Full": {
+          "qps": 93.26,
+          "imbalance_ratio": 1.112,
+          "split_4080": 0.27
+        }
+      }
+    },
+    "OGB-ArXiv": {
+      "uniform": {
+        "Single-RTX4080": {
+          "qps": 56.96,
+          "imbalance_ratio": 1.0,
+          "split_4080": 1.0
+        },
+        "Single-A100": {
+          "qps": 148.33,
+          "imbalance_ratio": 1.0,
+          "split_4080": 0.0
+        },
+        "Static-50-50": {
+          "qps": 113.91,
+          "imbalance_ratio": 2.628,
+          "split_4080": 0.5
+        },
+        "Static-HBM-BW-Split": {
+          "qps": 216.15,
+          "imbalance_ratio": 1.077,
+          "split_4080": 0.266
+        },
+        "Static-TFLOPS-Split": {
+          "qps": 80.18,
+          "imbalance_ratio": 7.592,
+          "split_4080": 0.715
+        },
+        "CREST-CostModel-NoRot": {
+          "qps": 215.55,
+          "imbalance_ratio": 1.039,
+          "split_4080": 0.25
+        },
+        "CREST-DualGPU-Full": {
+          "qps": 195.63,
+          "imbalance_ratio": 1.217,
+          "split_4080": 0.25
+        }
+      },
+      "skewed_hub_burst": {
+        "Single-RTX4080": {
+          "qps": 27.21,
+          "imbalance_ratio": 1.0,
+          "split_4080": 1.0
+        },
+        "Single-A100": {
+          "qps": 63.74,
+          "imbalance_ratio": 1.0,
+          "split_4080": 0.0
+        },
+        "Static-50-50": {
+          "qps": 35.63,
+          "imbalance_ratio": 8.988,
+          "split_4080": 0.5
+        },
+        "Static-HBM-BW-Split": {
+          "qps": 64.38,
+          "imbalance_ratio": 1.764,
+          "split_4080": 0.266
+        },
+        "Static-TFLOPS-Split": {
+          "qps": 31.28,
+          "imbalance_ratio": 19.02,
+          "split_4080": 0.715
+        },
+        "CREST-CostModel-NoRot": {
+          "qps": 68.64,
+          "imbalance_ratio": 1.542,
+          "split_4080": 0.25
+        },
+        "CREST-DualGPU-Full": {
+          "qps": 87.39,
+          "imbalance_ratio": 1.136,
+          "split_4080": 0.25
+        }
+      }
+    },
+    "OGB-WikiKG2": {
+      "uniform": {
+        "Single-RTX4080": {
+          "qps": 13.5,
+          "imbalance_ratio": 1.0,
+          "split_4080": 1.0
+        },
+        "Single-A100": {
+          "qps": 9.3,
+          "imbalance_ratio": 1.0,
+          "split_4080": 0.0
+        },
+        "Static-50-50": {
+          "qps": 18.93,
+          "imbalance_ratio": 1.409,
+          "split_4080": 0.5
+        },
+        "Static-HBM-BW-Split": {
+          "qps": 12.44,
+          "imbalance_ratio": 4.272,
+          "split_4080": 0.266
+        },
+        "Static-TFLOPS-Split": {
+          "qps": 19.14,
+          "imbalance_ratio": 1.66,
+          "split_4080": 0.711
+        },
+        "CREST-CostModel-NoRot": {
+          "qps": 19.05,
+          "imbalance_ratio": 1.4,
+          "split_4080": 0.5
+        },
+        "CREST-DualGPU-Full": {
+          "qps": 18.36,
+          "imbalance_ratio": 1.495,
+          "split_4080": 0.5
+        }
+      },
+      "skewed_hub_burst": {
+        "Single-RTX4080": {
+          "qps": 14.75,
+          "imbalance_ratio": 1.0,
+          "split_4080": 1.0
+        },
+        "Single-A100": {
+          "qps": 10.54,
+          "imbalance_ratio": 1.0,
+          "split_4080": 0.0
+        },
+        "Static-50-50": {
+          "qps": 18.23,
+          "imbalance_ratio": 1.807,
+          "split_4080": 0.5
+        },
+        "Static-HBM-BW-Split": {
+          "qps": 13.84,
+          "imbalance_ratio": 4.208,
+          "split_4080": 0.266
+        },
+        "Static-TFLOPS-Split": {
+          "qps": 22.15,
+          "imbalance_ratio": 1.355,
+          "split_4080": 0.711
+        },
+        "CREST-CostModel-NoRot": {
+          "qps": 18.28,
+          "imbalance_ratio": 1.805,
+          "split_4080": 0.5
+        },
+        "CREST-DualGPU-Full": {
+          "qps": 20.51,
+          "imbalance_ratio": 1.468,
+          "split_4080": 0.5
+        }
+      }
+    }
+  },
+  "e4b_disaggregated_e2e_graphrag_cwq": {
+    "num_requests": 32,
+    "gretriever_colocated_a100_req_per_s": 1.572,
+    "crest_colocated_a100_req_per_s": 14.15,
+    "crest_disaggregated_4080_a100_req_per_s": 13.62,
+    "speedup_over_gretriever_e2e": 8.67
+  }
+}

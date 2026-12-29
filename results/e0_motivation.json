@@ -1,0 +1,241 @@
+{
+  "timestamp": "2026-12-27T20:10:14",
+  "panels": {
+    "panel_a_memory_and_latency_wall": [
+      {
+        "dataset": "WebQSP",
+        "num_nodes": 420000,
+        "num_edges": 3126875,
+        "tau_v": 0.5569,
+        "raw_pyg_fp32_gb": 13.577,
+        "raw_pyg_fp16_gb": 6.812,
+        "crest_vram_gb": 1.432,
+        "compression_ratio_vs_fp32": 9.48,
+        "oom_on_16gb_4080_uncompressed": false,
+        "oom_on_80gb_a100_uncompressed": false,
+        "gretriever_score_ms_per_q": 14.89,
+        "gretriever_pcst_cpu_ms_per_q": 701.4,
+        "gretriever_total_ms_per_q": 716.29,
+        "cpu_solver_share_pct": 97.92,
+        "crest_total_ms_per_q": 8.053,
+        "crest_speedup_over_gretriever": 88.94,
+        "zero_prize_entity_pct": 99.996,
+        "slice_pruned_pct": 71.1,
+        "unreachable_horizon_node_pct": 84.162
+      },
+      {
+        "dataset": "CWQ",
+        "num_nodes": 340171,
+        "num_edges": 3850712,
+        "tau_v": 0.526,
+        "raw_pyg_fp32_gb": 16.044,
+        "raw_pyg_fp16_gb": 8.051,
+        "crest_vram_gb": 1.165,
+        "compression_ratio_vs_fp32": 13.77,
+        "oom_on_16gb_4080_uncompressed": false,
+        "oom_on_80gb_a100_uncompressed": false,
+        "gretriever_score_ms_per_q": 5.13,
+        "gretriever_pcst_cpu_ms_per_q": 553.55,
+        "gretriever_total_ms_per_q": 558.69,
+        "cpu_solver_share_pct": 99.08,
+        "crest_total_ms_per_q": 4.085,
+        "crest_speedup_over_gretriever": 136.75,
+        "zero_prize_entity_pct": 99.998,
+        "slice_pruned_pct": 69.47,
+        "unreachable_horizon_node_pct": 98.347
+      },
+      {
+        "dataset": "HotpotQA-KG",
+        "num_nodes": 11832,
+        "num_edges": 88071,
+        "tau_v": 0.442,
+        "raw_pyg_fp32_gb": 0.382,
+        "raw_pyg_fp16_gb": 0.192,
+        "crest_vram_gb": 0.044,
+        "compression_ratio_vs_fp32": 8.62,
+        "oom_on_16gb_4080_uncompressed": false,
+        "oom_on_80gb_a100_uncompressed": false,
+        "gretriever_score_ms_per_q": 0.5,
+        "gretriever_pcst_cpu_ms_per_q": 23.93,
+        "gretriever_total_ms_per_q": 24.42,
+        "cpu_solver_share_pct": 97.97,
+        "crest_total_ms_per_q": 12.606,
+        "crest_speedup_over_gretriever": 1.94,
+        "zero_prize_entity_pct": 99.849,
+        "slice_pruned_pct": 52.34,
+        "unreachable_horizon_node_pct": 50.831
+      },
+      {
+        "dataset": "OGB-ArXiv",
+        "num_nodes": 169343,
+        "num_edges": 1166243,
+        "tau_v": 0.5617,
+        "raw_pyg_fp32_gb": 5.112,
+        "raw_pyg_fp16_gb": 2.565,
+        "crest_vram_gb": 0.583,
+        "compression_ratio_vs_fp32": 8.76,
+        "oom_on_16gb_4080_uncompressed": false,
+        "oom_on_80gb_a100_uncompressed": false,
+        "gretriever_score_ms_per_q": 7.19,
+        "gretriever_pcst_cpu_ms_per_q": 902.49,
+        "gretriever_total_ms_per_q": 909.68,
+        "cpu_solver_share_pct": 99.21,
+        "crest_total_ms_per_q": 6.229,
+        "crest_speedup_over_gretriever": 146.04,
+        "zero_prize_entity_pct": 99.978,
+        "slice_pruned_pct": 50.96,
+        "unreachable_horizon_node_pct": 89.49
+      },
+      {
+        "dataset": "OGB-WikiKG2",
+        "num_nodes": 2500604,
+        "num_edges": 16108432,
+        "tau_v": 0.5054,
+        "raw_pyg_fp32_gb": 71.228,
+        "raw_pyg_fp16_gb": 35.734,
+        "crest_vram_gb": 7.776,
+        "compression_ratio_vs_fp32": 9.16,
+        "oom_on_16gb_4080_uncompressed": true,
+        "oom_on_80gb_a100_uncompressed": false,
+        "gretriever_score_ms_per_q": 8.16,
+        "gretriever_pcst_cpu_ms_per_q": 12951.31,
+        "gretriever_total_ms_per_q": 12959.46,
+        "cpu_solver_share_pct": 99.94,
+        "crest_total_ms_per_q": 92.095,
+        "crest_speedup_over_gretriever": 140.72,
+        "zero_prize_entity_pct": 99.996,
+        "slice_pruned_pct": 38.11,
+        "unreachable_horizon_node_pct": 70.652
+      },
+      {
+        "dataset": "OGB-Products",
+        "num_nodes": 2449029,
+        "num_edges": 61859012,
+        "tau_v": 0.5075,
+        "raw_pyg_fp32_gb": 246.237,
+        "raw_pyg_fp16_gb": 123.58,
+        "crest_vram_gb": 8.235,
+        "compression_ratio_vs_fp32": 29.9,
+        "oom_on_16gb_4080_uncompressed": true,
+        "oom_on_80gb_a100_uncompressed": true,
+        "gretriever_score_ms_per_q": 19.42,
+        "gretriever_pcst_cpu_ms_per_q": 64696.6,
+        "gretriever_total_ms_per_q": 64716.02,
+        "cpu_solver_share_pct": 99.97,
+        "crest_total_ms_per_q": 17.117,
+        "crest_speedup_over_gretriever": 3780.8,
+        "zero_prize_entity_pct": 99.994,
+        "slice_pruned_pct": 35.02,
+        "unreachable_horizon_node_pct": 84.619
+      }
+    ],
+    "panel_b_approx_truncation_bridge_loss": [
+      {
+        "dataset": "CWQ",
+        "crest_lossless_evidence_recall": 0.0211,
+        "approx_hnsw_seed_truncation": {
+          "top_3_recall": 0.0056,
+          "top_5_recall": 0.0044,
+          "top_10_recall": 0.0128
+        },
+        "recall_drop_at_top3_pct_pts": 1.55,
+        "recall_drop_at_top5_pct_pts": 1.67
+      },
+      {
+        "dataset": "HotpotQA-KG",
+        "crest_lossless_evidence_recall": 0.097,
+        "approx_hnsw_seed_truncation": {
+          "top_3_recall": 0.1138,
+          "top_5_recall": 0.1576,
+          "top_10_recall": 0.1847
+        },
+        "recall_drop_at_top3_pct_pts": -1.68,
+        "recall_drop_at_top5_pct_pts": -6.06
+      },
+      {
+        "dataset": "2WikiMQA-KG",
+        "crest_lossless_evidence_recall": 0.0706,
+        "approx_hnsw_seed_truncation": {
+          "top_3_recall": 0.0954,
+          "top_5_recall": 0.1217,
+          "top_10_recall": 0.1147
+        },
+        "recall_drop_at_top3_pct_pts": -2.48,
+        "recall_drop_at_top5_pct_pts": -5.11
+      },
+      {
+        "dataset": "MuSiQue-KG",
+        "crest_lossless_evidence_recall": 0.0638,
+        "approx_hnsw_seed_truncation": {
+          "top_3_recall": 0.0867,
+          "top_5_recall": 0.102,
+          "top_10_recall": 0.0895
+        },
+        "recall_drop_at_top3_pct_pts": -2.29,
+        "recall_drop_at_top5_pct_pts": -3.82
+      }
+    ],
+    "panel_c_hub_skew_and_warp_bucketing": [
+      {
+        "dataset": "CWQ",
+        "median_degree": 4.0,
+        "p99_degree": 227.0,
+        "max_hub_degree": 209719,
+        "top1pct_edge_share_pct": 53.51,
+        "unbucketed_ppr_solver_ms": 508.83,
+        "bucketed_4tier_ppr_solver_ms": 73.19,
+        "bucketing_kernel_speedup": 6.95
+      },
+      {
+        "dataset": "OGB-BioKG",
+        "median_degree": 22.0,
+        "p99_degree": 1279.2799999999988,
+        "max_hub_degree": 62733,
+        "top1pct_edge_share_pct": 42.41,
+        "unbucketed_ppr_solver_ms": 238.82,
+        "bucketed_4tier_ppr_solver_ms": 40.07,
+        "bucketing_kernel_speedup": 5.96
+      },
+      {
+        "dataset": "OGB-WikiKG2",
+        "median_degree": 6.0,
+        "p99_degree": 48.0,
+        "max_hub_degree": 1521027,
+        "top1pct_edge_share_pct": 42.03,
+        "unbucketed_ppr_solver_ms": 468.23,
+        "bucketed_4tier_ppr_solver_ms": 59.15,
+        "bucketing_kernel_speedup": 7.92
+      },
+      {
+        "dataset": "OGB-Products",
+        "median_degree": 26.0,
+        "p99_degree": 378.0,
+        "max_hub_degree": 17481,
+        "top1pct_edge_share_pct": 13.38,
+        "unbucketed_ppr_solver_ms": 156.05,
+        "bucketed_4tier_ppr_solver_ms": 51.87,
+        "bucketing_kernel_speedup": 3.01
+      }
+    ],
+    "panel_d_multihop_overlap": [
+      {
+        "dataset": "CWQ",
+        "active_cluster_overlap_pct": 100.0,
+        "subgraph_top40_overlap_pct": 57.06,
+        "residual_warmstart_push_reduction_pct": 15.49
+      },
+      {
+        "dataset": "HotpotQA-KG",
+        "active_cluster_overlap_pct": 100.0,
+        "subgraph_top40_overlap_pct": 59.8,
+        "residual_warmstart_push_reduction_pct": 15.66
+      },
+      {
+        "dataset": "MuSiQue-KG",
+        "active_cluster_overlap_pct": 100.0,
+        "subgraph_top40_overlap_pct": 57.66,
+        "residual_warmstart_push_reduction_pct": 7.57
+      }
+    ]
+  }
+}

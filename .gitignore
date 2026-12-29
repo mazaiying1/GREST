@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled C++/CUDA extensions & build artifacts
+*.so
+*.o
+*.cu.o
+build/
+bench/_ncu_target.py
+
+# Preprocessed datasets & local LLM checkpoints (generated via scripts/)
+data/
+models/
+
+# Pytest & OS artifacts
+.pytest_cache/
+.DS_Store
+._*

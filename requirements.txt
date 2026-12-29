@@ -1,0 +1,27 @@
+# Core Python & Scientific Computing (tested with Python 3.10 + CUDA 12.x / 13.x)
+numpy>=2.0.0
+scipy>=1.14.0
+pandas>=2.2.0
+pyarrow>=16.0.0
+matplotlib>=3.9.0
+
+# PyTorch & JIT CUDA / OpenMP Compilation (install matching CUDA wheel from https://pytorch.org)
+torch>=2.4.0
+ninja>=1.11.0
+pybind11>=2.12.0
+
+# Graph & Retrieval Baselines
+faiss-gpu-cu12>=1.8.0
+igraph>=0.11.0
+networkx>=3.3
+
+# Text Encoders & Downstream KGQA LLMs
+transformers>=4.45.0
+sentence-transformers>=3.2.0
+accelerate>=0.34.0
+
+# Exactness & Adversarial Test Suite
+pytest>=8.0.0
+
+# NOTE: For NumPy 2.x ABI compatibility, build `pcst_fast==1.0.10` from source after installing pybind11:
+#   pip install --no-build-isolation --no-binary pcst_fast pcst_fast==1.0.10

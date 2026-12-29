@@ -1,0 +1,117 @@
+{
+  "timestamp": "2026-12-28T04:34:02",
+  "e5_multihop_delta_reuse": {
+    "CWQ": {
+      "cold_chain_ms": 50.087,
+      "crest_delta_reuse_chain_ms": 50.118,
+      "subgcache_static_ms": 5.835,
+      "delta_reuse_speedup": 1.0,
+      "cold_evidence_recall_pct": 26.08,
+      "crest_delta_evidence_recall_pct": 26.08,
+      "subgcache_static_recall_pct": 2.75
+    },
+    "HotpotQA-KG": {
+      "cold_chain_ms": 110.816,
+      "crest_delta_reuse_chain_ms": 105.073,
+      "subgcache_static_ms": 14.341,
+      "delta_reuse_speedup": 1.05,
+      "cold_evidence_recall_pct": 68.88,
+      "crest_delta_evidence_recall_pct": 68.88,
+      "subgcache_static_recall_pct": 10.63
+    },
+    "2WikiMQA-KG": {
+      "cold_chain_ms": 45.256,
+      "crest_delta_reuse_chain_ms": 41.373,
+      "subgcache_static_ms": 5.925,
+      "delta_reuse_speedup": 1.09,
+      "cold_evidence_recall_pct": 56.78,
+      "crest_delta_evidence_recall_pct": 56.78,
+      "subgcache_static_recall_pct": 4.41
+    },
+    "MuSiQue-KG": {
+      "cold_chain_ms": 117.102,
+      "crest_delta_reuse_chain_ms": 111.371,
+      "subgcache_static_ms": 14.809,
+      "delta_reuse_speedup": 1.05,
+      "cold_evidence_recall_pct": 51.0,
+      "crest_delta_evidence_recall_pct": 51.0,
+      "subgcache_static_recall_pct": 6.15
+    }
+  },
+  "e6_monotonic_cuda_ablation": {
+    "CWQ": {
+      "V0_ExactGPU_Uncompressed_qps": 4.43,
+      "V1_RelCodebook_HalfRadiusHorizon_qps": 19.44,
+      "V2_OntoSLAP_DP4A_Slices_qps": 128.48,
+      "V3_ClusterCascade_BicliqueRuleCSR_qps": 127.08,
+      "V4_MultiHop_LipschitzReuse_qps": 163.95,
+      "V5_Full_CREST_DualGPU_Planner_qps": 229.72,
+      "total_cuda_ablation_speedup": 51.87
+    },
+    "HotpotQA-KG": {
+      "V0_ExactGPU_Uncompressed_qps": 33.4,
+      "V1_RelCodebook_HalfRadiusHorizon_qps": 65.01,
+      "V2_OntoSLAP_DP4A_Slices_qps": 75.69,
+      "V3_ClusterCascade_BicliqueRuleCSR_qps": 79.57,
+      "V4_MultiHop_LipschitzReuse_qps": 81.02,
+      "V5_Full_CREST_DualGPU_Planner_qps": 108.52,
+      "total_cuda_ablation_speedup": 3.25
+    },
+    "OGB-ArXiv": {
+      "V0_ExactGPU_Uncompressed_qps": 8.59,
+      "V1_RelCodebook_HalfRadiusHorizon_qps": 50.89,
+      "V2_OntoSLAP_DP4A_Slices_qps": 212.66,
+      "V3_ClusterCascade_BicliqueRuleCSR_qps": 215.93,
+      "V4_MultiHop_LipschitzReuse_qps": 253.9,
+      "V5_Full_CREST_DualGPU_Planner_qps": 270.68,
+      "total_cuda_ablation_speedup": 31.52
+    },
+    "OGB-WikiKG2": {
+      "V0_ExactGPU_Uncompressed_qps": 0.6,
+      "V1_RelCodebook_HalfRadiusHorizon_qps": 1.5,
+      "V2_OntoSLAP_DP4A_Slices_qps": 9.31,
+      "V3_ClusterCascade_BicliqueRuleCSR_qps": 9.37,
+      "V4_MultiHop_LipschitzReuse_qps": 35.06,
+      "V5_Full_CREST_DualGPU_Planner_qps": 46.37,
+      "total_cuda_ablation_speedup": 77.85
+    }
+  },
+  "e6_stage_breakdown": {
+    "CWQ": {
+      "stage_x_prize_ms": 3.369,
+      "stage_y_horizon_ms": 84.889,
+      "stage_z_solver_ms": 162.7,
+      "total_ms": 250.958,
+      "stage_x_pct": 1.34,
+      "stage_y_pct": 33.83,
+      "stage_z_pct": 64.83
+    },
+    "HotpotQA-KG": {
+      "stage_x_prize_ms": 0.976,
+      "stage_y_horizon_ms": 52.331,
+      "stage_z_solver_ms": 348.857,
+      "total_ms": 402.163,
+      "stage_x_pct": 0.24,
+      "stage_y_pct": 13.01,
+      "stage_z_pct": 86.75
+    },
+    "OGB-ArXiv": {
+      "stage_x_prize_ms": 2.898,
+      "stage_y_horizon_ms": 48.453,
+      "stage_z_solver_ms": 96.848,
+      "total_ms": 148.199,
+      "stage_x_pct": 1.96,
+      "stage_y_pct": 32.69,
+      "stage_z_pct": 65.35
+    },
+    "OGB-WikiKG2": {
+      "stage_x_prize_ms": 33.83,
+      "stage_y_horizon_ms": 3114.099,
+      "stage_z_solver_ms": 266.664,
+      "total_ms": 3414.593,
+      "stage_x_pct": 0.99,
+      "stage_y_pct": 91.2,
+      "stage_z_pct": 7.81
+    }
+  }
+}
